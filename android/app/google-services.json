@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "484771808507",
+    "project_id": "ilmistan-fc04e",
+    "storage_bucket": "ilmistan-fc04e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484771808507:android:4a4f0d377d11e98c6ddc5e",
+        "android_client_info": {
+          "package_name": "com.example.ilmistan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBet1NdfdZv3qwojVV9CxFN7zmkfNc_4uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484771808507:android:a5c4736be65613c46ddc5e",
+        "android_client_info": {
+          "package_name": "com.ilmistan.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBet1NdfdZv3qwojVV9CxFN7zmkfNc_4uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
